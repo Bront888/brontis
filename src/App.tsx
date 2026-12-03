@@ -116,6 +116,27 @@ const caseStudies: CaseStudy[] = [
       "A storefront that feels premium yet stays simple for Nigerian shoppers: familiar payment options, an order path through WhatsApp for people who prefer to talk first, and a catalogue the owner can keep up to date.",
     link: { label: "Visit the store", href: "https://bworld-interiors.chinedumjideofor.workers.dev/" },
   },
+  {
+    id: "bworld-ai-assistant",
+    name: "Bworld AI Assistant",
+    kind: "AI assistant",
+    summary:
+      "An AI assistant designed to deliver useful answers grounded in relevant Bworld information.",
+    tile: "ink",
+    facts: [
+      { label: "Role", value: "AI engineering" },
+      { label: "Focus", value: "Retrieval and evaluation" },
+    ],
+    builtHeading: "Core capabilities",
+    built: [
+      "RAG",
+      "Evals",
+    ],
+    focusHeading: "Engineering focus",
+    focus:
+      "Combining retrieval with systematic evaluation to improve answer relevance and reliability.",
+    link: { label: "View on GitHub", href: "https://github.com/bront888/bworld-ai-assistant" },
+  },
 ];
 
 const steps = [
@@ -135,28 +156,28 @@ const steps = [
 
 const capabilities = [
   {
-    title: "Product development",
-    text: "From an early idea to a working product, with the structure needed to keep growing.",
+    title: "AI application engineering",
+    text: "Practical LLM products with structured prompts, tool use, retrieval and reliable application boundaries.",
   },
   {
-    title: "Frontend engineering",
-    text: "Responsive interfaces where interaction, hierarchy and performance work together.",
+    title: "RAG systems",
+    text: "Document ingestion, embeddings, vector search and grounded response pipelines designed for relevance.",
+  },
+  {
+    title: "LLM evaluation",
+    text: "Test datasets, automated scoring and repeatable quality checks for accuracy, grounding and regressions.",
+  },
+  {
+    title: "Agent workflows",
+    text: "Controlled multi-step systems that use tools, manage state and keep complex actions predictable.",
   },
   {
     title: "Backend systems",
-    text: "APIs, authentication, data models and business logic designed for predictable behaviour.",
+    text: "Python APIs, authentication, data models and infrastructure for dependable AI-powered services.",
   },
   {
-    title: "Mobile applications",
-    text: "Cross-platform apps that carry the product beyond the browser.",
-  },
-  {
-    title: "UI and visual design",
-    text: "Visual systems that make products clearer, more memorable and easier to trust.",
-  },
-  {
-    title: "Technical problem solving",
-    text: "Breaking complicated problems into smaller decisions, then building and testing the solution.",
+    title: "Production product engineering",
+    text: "From prototype to usable product, with testing, observability and the technical foundations needed to grow.",
   },
 ];
 
@@ -268,11 +289,11 @@ function Hero() {
       <div className="grid gap-12 px-6 pt-12 sm:px-10 sm:pt-16 lg:grid-cols-12 lg:gap-10 lg:px-14 lg:pt-20">
         <motion.div variants={stagger} initial="hidden" animate="show" className="lg:col-span-7 lg:pb-24">
           <motion.h1 variants={rise} className="max-w-[16ch] text-[2.6rem] leading-[1.05] sm:text-6xl lg:text-[4.5rem]">
-            I build software and products people can rely on.
+            I build practical AI systems people can rely on.
           </motion.h1>
           <motion.p variants={rise} className="mt-8 max-w-[56ch] text-lg leading-relaxed text-muted-ink">
-            I’m Brontis, a software developer and product builder in Lagos, Nigeria. I work across web, mobile and
-            backend systems, and I’m currently building OSBRONT, a healthcare platform for Africa.
+            I’m Brontis, an AI and software engineer in Lagos, Nigeria. I build RAG applications, agent workflows,
+            evaluation systems and the backend foundations that turn prototypes into dependable products.
           </motion.p>
           <motion.div variants={rise} className="mt-10 flex flex-wrap gap-3">
             <Button href="#work" variant="light">
@@ -293,7 +314,7 @@ function Hero() {
           <TiltPortrait />
           <figcaption className="border-t border-line px-5 py-4">
             <p className="font-serif text-xl">Brontis</p>
-            <p className="text-sm text-muted-ink">Software developer and product builder</p>
+            <p className="text-sm text-muted-ink">AI and software engineer</p>
           </figcaption>
         </motion.figure>
       </div>
@@ -318,11 +339,11 @@ function Hero() {
 
 function Work() {
   return (
-    <Panel id="work" label="Selected work" className="p-6 sm:p-10 lg:p-14">
+    <Panel id="work" label="AI and product engineering" className="p-6 sm:p-10 lg:p-14">
       <div className="grid gap-6 lg:grid-cols-12 lg:gap-10">
-        <h2 className="text-4xl leading-[1.1] sm:text-5xl lg:col-span-5">Selected work</h2>
+        <h2 className="text-4xl leading-[1.1] sm:text-5xl lg:col-span-5">AI and product engineering</h2>
         <p className="max-w-[52ch] text-lg text-muted-ink lg:col-span-6 lg:col-start-7">
-          Ventures and products I’m building and shaping, plus the code I share along the way.
+          AI systems and software products I’m building, shaping and testing in public.
         </p>
       </div>
 
@@ -334,8 +355,8 @@ function Work() {
         <article className="border-t border-line pt-10 lg:pt-14">
           <div className="grid gap-6 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-5">
-              <h3 className="text-3xl leading-tight sm:text-4xl">Building in public</h3>
-              <p className="mt-2 text-muted-ink">Experiments and learning</p>
+              <h3 className="text-3xl leading-tight sm:text-4xl">AI experiments in public</h3>
+              <p className="mt-2 text-muted-ink">Engineering prototypes and evaluation</p>
             </div>
             <div className="lg:col-span-7">
               <p className="max-w-[62ch] text-lg leading-relaxed">
@@ -448,18 +469,20 @@ function About() {
     <Panel id="about" label="About" className="p-6 sm:p-10 lg:p-14">
       <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
         <h2 className="text-4xl leading-[1.1] sm:text-5xl lg:col-span-5">
-          I start with the problem, then choose the technology.
+          I start with the outcome, then engineer the AI system.
         </h2>
 
         <div className="lg:col-span-7">
           <div className="max-w-[62ch] space-y-5 text-lg leading-relaxed">
             <p>
-              I build across web, mobile and backend systems, but technology is never the starting point. I care about
-              why something should exist, who it serves and how well it works.
+              I design and build AI applications with RAG, agents, structured outputs and dependable backend systems.
+              The goal is not only to make a model respond; it is to build a product that is grounded, measurable and
+              useful in real workflows.
             </p>
             <p className="text-muted-ink">
-              I move between disciplines, writing software, shaping interfaces and thinking through products, and I
-              refine the details that make an experience feel intentional.
+              I work across Python, FastAPI, embeddings and vector search, with automated evaluation to test quality,
+              catch regressions and improve retrieval. I bring full-stack engineering and product judgment to the same
+              work, from the first prototype through a production-ready service.
             </p>
           </div>
 
@@ -487,7 +510,7 @@ function Capabilities() {
       <div className="grid gap-6 lg:grid-cols-12 lg:gap-10">
         <h2 className="text-4xl leading-[1.1] sm:text-5xl lg:col-span-5">What I can help with</h2>
         <p className="max-w-[52ch] text-lg text-muted-ink lg:col-span-6 lg:col-start-7">
-          A practical mix of engineering, product thinking and visual craft.
+          Applied AI, evaluation and backend engineering for products that need to work in practice.
         </p>
       </div>
 
